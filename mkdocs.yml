@@ -1,0 +1,90 @@
+site_name: Oracle DBA1 Reference
+site_description: Personal Oracle DBA reference — commands, views, examples, and use cases
+site_url: https://YOUR_GITHUB_USERNAME.github.io/oracle-dba-ref/
+
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: deep orange
+    accent: orange
+  font:
+    text: JetBrains Mono
+    code: JetBrains Mono
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - navigation.instant
+    - search.highlight
+    - search.suggest
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - toc.follow
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/database
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - tags
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - "1 · Architecture & Diagnostics":
+    - Overview: 01-architecture/index.md
+    - Startup & Shutdown: 01-architecture/startup-shutdown.md
+    - Archive Logging: 01-architecture/archive-logging.md
+    - Alert Log & ADR: 01-architecture/alert-log-adr.md
+  - "2 · Storage Management":
+    - Overview: 02-storage/index.md
+    - Tablespace Admin: 02-storage/tablespaces.md
+    - Datafile Management: 02-storage/datafiles.md
+    - Storage Views: 02-storage/storage-views.md
+  - "3 · User Administration":
+    - Overview: 03-users/index.md
+    - Account Management: 03-users/accounts.md
+    - Quotas & Defaults: 03-users/quotas.md
+  - "4 · Security & Privileges":
+    - Overview: 04-security/index.md
+    - System & Object Privileges: 04-security/privileges.md
+    - Role Administration: 04-security/roles.md
+    - User Profiles: 04-security/profiles.md
+  - "5 · Advanced Authentication":
+    - Overview: 05-auth/index.md
+    - SYS & SYSTEM: 05-auth/sys-system.md
+    - OS Authentication: 05-auth/os-auth.md
+    - SYSDBA & Password File: 05-auth/sysdba-pwdfile.md
+  - "6 · Oracle Networking":
+    - Overview: 06-networking/index.md
+    - The Listener: 06-networking/listener.md
+    - TNS Configuration: 06-networking/tns-config.md
+    - Troubleshooting: 06-networking/troubleshooting.md
+  - Quick Reference: quick-reference.md
