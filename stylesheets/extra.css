@@ -1,0 +1,68 @@
+/* ── Oracle DBA Reference — Custom Dark Theme ── */
+:root {
+  --md-code-bg-color: #0d1117;
+  --md-code-fg-color: #e6edf3;
+}
+
+/* Nav tabs */
+.md-tabs { background-color: #1a1a2e; }
+
+/* Copy button always visible */
+.md-clipboard { opacity: 0.6; }
+.md-clipboard:hover { opacity: 1; color: #ff6d00; }
+
+/* Admonition title colors */
+.md-typeset .admonition.tip > .admonition-title { background-color: rgba(255,109,0,.15); }
+
+/* Code blocks — slightly warmer bg */
+.md-typeset pre > code {
+  border: 1px solid #30363d;
+  border-radius: 6px;
+}
+
+/* Table striping */
+.md-typeset table:not([class]) tr:nth-child(even) {
+  background-color: rgba(255,255,255,.04);
+}
+
+/* Tag pills */
+.md-tag { background-color: #ff6d00 !important; }
+
+/* Inline SQL keyword highlight */
+code { color: #ff9a3c; }
+
+/* TOC active link */
+.md-nav__link--active { color: #ff6d00 !important; font-weight: 700; }
+
+/* Hero banner on home */
+.hero-banner {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  border: 1px solid #ff6d00;
+  border-radius: 12px;
+  padding: 2.5rem 2rem;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+.hero-banner h1 { color: #ff6d00; font-size: 2rem; margin: 0 0 .5rem; }
+.hero-banner p  { color: #9ba3af; margin: 0; }
+
+/* Category cards */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+.card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 1.2rem 1.4rem;
+  transition: border-color .2s, transform .2s;
+  text-decoration: none !important;
+  display: block;
+}
+.card:hover { border-color: #ff6d00; transform: translateY(-2px); }
+.card .card-icon { font-size: 1.8rem; margin-bottom: .5rem; }
+.card h3 { color: #e6edf3; margin: 0 0 .4rem; font-size: 1rem; }
+.card p  { color: #8b949e; margin: 0; font-size: .85rem; line-height: 1.4; }
